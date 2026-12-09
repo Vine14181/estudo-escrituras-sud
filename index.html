@@ -759,7 +759,7 @@ Regras:
                     }
                 }
             } catch (e) {
-                elFeedback.innerHTML = "❌ Erro ao analisar: " + e.message;
+                elFeedback.textContent = "❌ Erro ao analisar: " + e.message; // texto puro: a mensagem vem de fora (API)
                 console.error(e);
             } finally {
                 carregando = false;
