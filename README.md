@@ -1,4 +1,4 @@
-# 📖 Estudo das Escrituras — Quiz com IA
+# 📖 Estudo das Escrituras (quiz com IA)
 
 Quiz web de perguntas e respostas sobre o evangelho de A Igreja de Jesus Cristo
 dos Santos dos Últimos Dias. A inteligência artificial gera perguntas de nível
@@ -25,8 +25,8 @@ incorreta. Pensado para uma dinâmica em grupo (ex.: crianças).
 
 ## Requisitos
 
-- Um navegador moderno (Google Chrome ou Microsoft Edge recomendados — o
-  reconhecimento de voz depende deles).
+- Um navegador moderno. O Google Chrome e o Microsoft Edge são os
+  recomendados, porque o reconhecimento de voz depende deles.
 - Uma chave de API gratuita do Google Gemini (obrigatória).
 - Opcionalmente, uma chave da Groq (usada como backup).
 
